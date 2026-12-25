@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>风景 on 星沉xingch</title>
+        <link>https://xingchblog.pages.dev/categories/%E9%A3%8E%E6%99%AF/</link>
+        <description>Recent content in 风景 on 星沉xingch</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <copyright>星沉xingch</copyright><atom:link href="https://xingchblog.pages.dev/categories/%E9%A3%8E%E6%99%AF/index.xml" rel="self" type="application/rss+xml" />
+    </channel>
+</rss>
